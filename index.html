@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <title>Document</title>
+</head>
+<body>
+
+    <!-- navbar -->
+     <div class="navbar bg-indigo-700 shadow-sm fixed top-0 left-0 right-0 z-50">
+  <div class="navbar-start">
+    <div class="dropdown">
+      <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
+      </div>
+      <ul
+        tabindex="-1"
+        class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+        <li><a  href="#home">Home</a></li>
+      <li><a  href="#about"> About</a></li>
+      <li><a  href="#portfolio"> Projects  </a></li>
+      <li><a  href="#project-detail"> Project Detail  </a></li>
+      <li><a  href="#contact">Contact </a></li>
+      </ul>
+    </div>
+    <a class="btn btn-ghost text-xl">My Portfolio</a>
+  </div>
+  <div class="navbar-center hidden lg:flex">
+    <ul class="menu menu-horizontal px-1">
+      <li><a class="text-white" href="#home">Home</a></li>
+      <li><a class="text-white"  href="#about"> About</a></li>
+      <li><a class="text-white"  href="#portfolio"> Projects  </a></li>
+      <li><a class="text-white"  href="#project-detail"> Project Detail  </a></li>
+      <li><a  class="text-white" href="#contact">Contact </a></li>
+    </ul>
+  </div>
+  
+</div>
+     <!-- Hero Section -->
+  <section class="h-screen flex flex-col justify-center items-center text-center bg-gradient-to-r from-indigo-500 to-purple-600 text-white" id="home">
+    <img src="/file.enc" alt="Profile Photo" class="w-32 h-32 rounded-full mb-6 shadow-lg">
+    <h1 class="text-4xl md:text-6xl font-bold">Ovinur Rahman Tinan</h1>
+    <p class="text-xl md:text-2xl mt-2">Digital Designer & Frontend Developer</p>
+    <p class="mt-4 text-lg">Crafting sleek interfaces that blend creativity with code.</p>
+    <div class="mt-6 space-x-4">
+      <a href="#projects" class="px-6 py-3 bg-white text-indigo-600 font-semibold rounded-lg shadow hover:bg-gray-200">View My Work</a>
+      <a href="#contact" class="px-6 py-3 bg-indigo-700 font-semibold rounded-lg shadow hover:bg-indigo-800">Get In Touch</a>
+    </div>
+  </section>
+
+  <!-- About Me Snippet -->
+  <section id="about1" class="py-16 px-6 md:px-20 bg-white text-center">
+    <h2 class="text-3xl font-bold mb-4">About Me</h2>
+    <p class="max-w-2xl mx-auto text-lg">
+     I’m Tinan, a Bangladesh-based designer and developer passionate about building intuitive digital experiences. With a focus on clean design and efficient code, I help turn ideas into impactful digital products.
+    </p>
+    <a href="about.html" class="mt-6 inline-block px-6 py-3 bg-indigo-600 text-white rounded-lg shadow hover:bg-indigo-700">Read More</a>
+  </section>
+
+  <!-- Skills Showcase -->
+ <section id="skills" class="py-16 px-6 md:px-20 bg-gray-100">
+  <h2 class="text-3xl font-bold text-center mb-10">Key Skills</h2>
+
+  <!-- Wrapper to center boxes -->
+  <div class="flex justify-center">
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+      
+      <!-- Box 1 -->
+      <div class="relative w-[100px] h-[100px] group">
+        <img src="/asset/HTML5_logo_and_wordmark.svg.png" alt="HTML5" class="w-full h-full object-cover rounded">
+        <div class="absolute inset-0 bg-black bg-opacity-60 flex items-center justify-center opacity-0 group-hover:opacity-100 transition">
+          <span class="text-white text-sm font-semibold">HTML5</span>
+        </div>
+      </div>
+
+      <!-- Box 2 -->
+      <div class="relative w-[100px] h-[100px] group">
+        <img src="/asset/CSS3_logo_and_wordmark.svg.png" alt="CSS3" class="w-full h-full object-cover rounded">
+        <div class="absolute inset-0 bg-black bg-opacity-60 flex items-center justify-center opacity-0 group-hover:opacity-100 transition">
+          <span class="text-white text-sm font-semibold">CSS3</span>
+        </div>
+      </div>
+
+      <!-- Box 3 -->
+      <div class="relative w-[100px] h-[100px] group">
+        <img src="/asset/javascript-logo-javascript-icon-transparent-free-png.webp" alt="JavaScript" class="w-full h-full object-cover rounded">
+        <div class="absolute inset-0 bg-black bg-opacity-60 flex items-center justify-center opacity-0 group-hover:opacity-100 transition">
+          <span class="text-white text-sm font-semibold">JavaScript</span>
+        </div>
+      </div>
+
+      <!-- Box 4 -->
+      <div class="relative w-[100px] h-[100px] group">
+        <img src="/asset/github-logo-png-hd-11659780126wgzczltlbm.png" alt="GitHub" class="w-full h-full object-cover rounded">
+        <div class="absolute inset-0 bg-black bg-opacity-60 flex items-center justify-center opacity-0 group-hover:opacity-100 transition">
+          <span class="text-white text-sm font-semibold">GitHub</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+  <!-- Latest Projects -->
+  <section id="projects" class="py-16 px-6 md:px-20 bg-white">
+    <h2 class="text-3xl font-bold text-center mb-10">Latest Projects</h2>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="bg-gray-100 rounded-lg shadow hover:shadow-lg overflow-hidden">
+        <img src="/asset/i1 (1).jpg" alt="Project 1" class="w-full h-48 object-cover">
+        <div class="p-6">
+          <h3 class="text-xl font-semibold">Portfolio Website Redesign</h3>
+          <p class="mt-2 text-gray-600">A sleek redesign showcasing modern UI principles.</p>
+          <a href="#" class="mt-4 inline-block text-indigo-600 font-semibold">View Case Study →</a>
+        </div>
+      </div>
+      <div class="bg-gray-100 rounded-lg shadow hover:shadow-lg overflow-hidden">
+        <img src="/asset/i2.jpg" alt="Project 2" class="w-full h-48 object-cover">
+        <div class="p-6">
+          <h3 class="text-xl font-semibold">E-commerce Storefront</h3>
+          <p class="mt-2 text-gray-600">React-based storefront with Stripe integration.</p>
+          <a href="#" class="mt-4 inline-block text-indigo-600 font-semibold">View Case Study →</a>
+        </div>
+      </div>
+      <div class="bg-gray-100 rounded-lg shadow hover:shadow-lg overflow-hidden">
+        <img src="/asset/i3.jpg" alt="Project 3" class="w-full h-48 object-cover">
+        <div class="p-6">
+          <h3 class="text-xl font-semibold">Mobile App UI Kit</h3>
+          <p class="mt-2 text-gray-600">A Figma kit for cross-platform mobile apps.</p>
+          <a href="#" class="mt-4 inline-block text-indigo-600 font-semibold">View Case Study →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- about -->
+   <section id="about" class="py-16 px-6 md:px-20 bg-white">
+  <!-- Detailed Introduction -->
+  <h2 class="text-3xl font-bold text-center mb-10">About Me</h2>
+  <p class="max-w-3xl mx-auto text-lg text-gray-700 leading-relaxed text-center">
+Hi, I’m Tinan — a passionate Bangladeshi Web designer and developer with a love for crafting intuitive digital experiences. My journey began with a fascination for design, which grew into a passion for blending creativity and technology. I enjoy solving problems, building clean interfaces, and bringing ideas to life.
+  </p>
+
+  <!-- Core Values / Philosophy -->
+  <div class="mt-12 text-center">
+    <h3 class="text-2xl font-semibold mb-6">Core Values</h3>
+    <div class="flex flex-col md:flex-row justify-center gap-8">
+      <div class="bg-gray-100 p-6 rounded-lg shadow w-full md:w-1/3">
+        <h4 class="font-bold text-indigo-600 mb-2">Clean Design</h4>
+        <p class="text-gray-600">I believe in creating simple, modern, and visually appealing designs that make digital experiences enjoyable.</p>
+      </div>
+      <div class="bg-gray-100 p-6 rounded-lg shadow w-full md:w-1/3">
+        <h4 class="font-bold text-indigo-600 mb-2">User Experience</h4>
+        <p class="text-gray-600">I focus on designing websites that are easy to use, intuitive, and user-friendly.</p>
+      </div>
+      <div class="bg-gray-100 p-6 rounded-lg shadow w-full md:w-1/3">
+        <h4 class="font-bold text-indigo-600 mb-2">Efficient Code</h4>
+        <p class="text-gray-600">I write clean, structured, and optimized code to build fast and reliable websites.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Full Skill Set Matrix -->
+ <div class="mt-16">
+  <h3 class="text-2xl font-semibold text-center mb-8">Full Skill Set</h3>
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+    
+    <div class="bg-gray-100 p-4 rounded shadow transition hover:bg-gradient-to-r hover:from-indigo-500 hover:to-purple-600 hover:text-white">
+      HTML5
+    </div>
+    
+    <div class="bg-gray-100 p-4 rounded shadow transition hover:bg-gradient-to-r hover:from-pink-500 hover:to-yellow-500 hover:text-white">
+      CSS3
+    </div>
+    
+    <div class="bg-gray-100 p-4 rounded shadow transition hover:bg-gradient-to-r hover:from-green-400 hover:to-blue-500 hover:text-white">
+      JavaScript
+    </div>
+    
+    <div class="bg-gray-100 p-4 rounded shadow transition hover:bg-gradient-to-r hover:from-cyan-500 hover:to-indigo-600 hover:text-white">
+      Tailwind CSS
+    </div>
+    
+    <div class="bg-gray-100 p-4 rounded shadow transition hover:bg-gradient-to-r hover:from-orange-500 hover:to-red-600 hover:text-white">
+      Bootstrap
+    </div>
+    
+    <div class="bg-gray-100 p-4 rounded shadow transition hover:bg-gradient-to-r hover:from-gray-700 hover:to-black hover:text-white">
+      GitHub
+    </div>
+
+  </div>
+</div>
+
+
+
+  <!-- Education & Experience Timeline -->
+  <div class="mt-16">
+    <h3 class="text-2xl font-semibold text-center mb-8">Education & Experience</h3>
+    <div class="relative   max-w-2xl mx-auto">
+      <!-- Timeline Item -->
+      <div class="mb-10 ml-6">
+       
+        <h4 class="font-bold">Higher Secondary Certificate (HSC)</h4>
+        <span class="text-sm text-gray-500">2025 – Present</span>
+        <p class="mt-2 text-gray-600">Studied general academic subjects and developed an interest in technology and web development.</p>
+      </div>
+      <!-- Timeline Item -->
+      <div class="mb-10 ml-6">
+      
+        <h4 class="font-bold">Secondary School Certificate (SSC)</h4>
+        <span class="text-sm text-gray-500">2021-2022</span>
+        <p class="mt-2 text-gray-600">Built a strong academic foundation and began exploring computers and digital design.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Resume Download CTA -->
+  <div class="mt-16 text-center">
+    <a href="asset/tinan.pdf" download class="px-8 py-4 bg-indigo-600 text-white font-semibold rounded-lg shadow hover:bg-indigo-700">
+      Download Resume
+    </a>
+  </div>
+</section>
+<!-- about -->
+
+<!-- projects -->
+ <section id="portfolio" class="py-16 px-6 md:px-20 bg-gray-50">
+  <!-- Section Title -->
+  <h2 class="text-3xl font-bold text-center mb-10">My Projects</h2>
+
+  <!-- Project Filter (UI-only) -->
+  <div class="flex justify-center gap-4 mb-12 flex-wrap">
+    <button class="px-4 py-2 bg-gray-200 rounded hover:bg-indigo-600 hover:text-white transition">All</button>
+    <button class="px-4 py-2 bg-gray-200 rounded hover:bg-indigo-600 hover:text-white transition">Web Design</button>
+    <button class="px-4 py-2 bg-gray-200 rounded hover:bg-indigo-600 hover:text-white transition">Branding</button>
+    <button class="px-4 py-2 bg-gray-200 rounded hover:bg-indigo-600 hover:text-white transition">Mobile App</button>
+    <button class="px-4 py-2 bg-gray-200 rounded hover:bg-indigo-600 hover:text-white transition">Frontend</button>
+  </div>
+
+  <!-- Project Grid -->
+  <div class="grid md:grid-cols-3 gap-8">
+    
+    <!-- Project Card -->
+    <div class="bg-white rounded-lg shadow hover:shadow-lg overflow-hidden">
+      <img src="asset/im1 (1).jpg" alt="im1" class="w-full h-48 object-cover">
+      <div class="p-6">
+        <h3 class="text-xl font-semibold">Portfolio Website Redesign</h3>
+        <p class="mt-2 text-gray-600">A sleek redesign showcasing modern UI principles.</p>
+        <div class="mt-3 flex flex-wrap gap-2">
+          <span class="px-2 py-1 bg-indigo-100 text-indigo-600 text-sm rounded">HTML5</span>
+          <span class="px-2 py-1 bg-indigo-100 text-indigo-600 text-sm rounded">Tailwind CSS</span>
+          <span class="px-2 py-1 bg-indigo-100 text-indigo-600 text-sm rounded">JavaScript</span>
+        </div>
+        <a href="#project-detail" class="mt-4 inline-block text-indigo-600 font-semibold hover:underline">View Case Study →</a>
+      </div>
+    </div>
+
+    <!-- Project Card -->
+    <div class="bg-white rounded-lg shadow hover:shadow-lg overflow-hidden">
+      <img src="asset/im2.jpg" alt="im2" class="w-full h-48 object-cover">
+      <div class="p-6">
+        <h3 class="text-xl font-semibold">E-commerce Storefront</h3>
+        <p class="mt-2 text-gray-600">React-based storefront with Stripe integration.</p>
+        <div class="mt-3 flex flex-wrap gap-2">
+          <span class="px-2 py-1 bg-indigo-100 text-indigo-600 text-sm rounded">React</span>
+          <span class="px-2 py-1 bg-indigo-100 text-indigo-600 text-sm rounded">Stripe</span>
+          <span class="px-2 py-1 bg-indigo-100 text-indigo-600 text-sm rounded">Node.js</span>
+        </div>
+        <a href="#project-detail" class="mt-4 inline-block text-indigo-600 font-semibold hover:underline">View Case Study →</a>
+      </div>
+    </div>
+
+    <!-- Project Card -->
+    <div class="bg-white rounded-lg shadow hover:shadow-lg overflow-hidden">
+      <img src="asset/im3.jpg" alt="im3" class="w-full h-48 object-cover">
+      <div class="p-6">
+        <h3 class="text-xl font-semibold">Mobile App UI Kit</h3>
+        <p class="mt-2 text-gray-600">A Figma kit for cross-platform mobile apps.</p>
+        <div class="mt-3 flex flex-wrap gap-2">
+          <span class="px-2 py-1 bg-indigo-100 text-indigo-600 text-sm rounded">Figma</span>
+          <span class="px-2 py-1 bg-indigo-100 text-indigo-600 text-sm rounded">UI/UX</span>
+          <span class="px-2 py-1 bg-indigo-100 text-indigo-600 text-sm rounded">Prototyping</span>
+        </div>
+        <a href="#project-detail" class="mt-4 inline-block text-indigo-600 font-semibold hover:underline">View Case Study →</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- project detail -->
+
+
+<section id="project-detail" class="py-16 px-6 md:px-20 bg-white">
+  <!-- Project Overview -->
+  <h2 class="text-3xl font-bold text-center mb-10">Project Case Study</h2>
+  <div class="max-w-4xl mx-auto bg-gray-100 p-8 rounded-lg shadow">
+    <h3 class="text-2xl font-semibold mb-4">Project Overview</h3>
+    <ul class="space-y-2 text-gray-700">
+      <li><strong>Client:</strong> Personal Project</li>
+      <li><strong>Role:</strong> Designer & Frontend Developer</li>
+      <li><strong>Timeline:</strong> Jan 2025 – Mar 2025</li>
+      <li><strong>Technologies:</strong> HTML5, Tailwind CSS, JavaScript, Tailwind CSS, bootstrap</li>
+    </ul>
+  </div>
+
+  <!-- Problem & Solution -->
+  <div class="max-w-4xl mx-auto mt-12">
+    <h3 class="text-2xl font-semibold mb-4">Problem & Solution</h3>
+    <p class="text-gray-700 leading-relaxed">
+      The challenge was to create a responsive, modern portfolio website that highlights both design and development skills. 
+      My solution was to build a clean, minimal interface using Tailwind CSS and React, ensuring fast performance and scalability.
+    </p>
+  </div>
+
+  <!-- Process Breakdown -->
+  <div class="max-w-4xl mx-auto mt-12">
+    <h3 class="text-2xl font-semibold mb-6">Process Breakdown</h3>
+    <div class="space-y-6">
+      <div>
+        <h4 class="font-bold text-indigo-600">Research</h4>
+        <p class="text-gray-700">Analyzed competitor portfolios and identified best practices in UI/UX design.</p>
+      </div>
+      <div>
+        <h4 class="font-bold text-indigo-600">Wireframing</h4>
+        <p class="text-gray-700">Created low-fidelity wireframes to map out layout and user flow.</p>
+      </div>
+      <div>
+        <h4 class="font-bold text-indigo-600">Development</h4>
+        <p class="text-gray-700">Implemented responsive components with Tailwind CSS and integrated React for dynamic rendering.</p>
+      </div>
+      <div>
+        <h4 class="font-bold text-indigo-600">Testing</h4>
+        <p class="text-gray-700">Conducted cross-browser and device testing to ensure consistent performance.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Visual Mockups / Screenshots -->
+  <div class="max-w-4xl mx-auto mt-12">
+    <h3 class="text-2xl font-semibold mb-6">Visual Mockups</h3>
+    <div class="grid md:grid-cols-2 gap-6">
+      <img src="/asset/i3.jpg" alt="Mockup 1" class="rounded-lg shadow">
+      <img src="/asset/im1 (1).jpg" alt="Mockup 2" class="rounded-lg shadow">
+      <img src="/asset/im2.jpg" alt="Mockup 3" class="rounded-lg shadow">
+      <img src="/asset/i2.jpg" alt="Mockup 4" class="rounded-lg shadow">
+    </div>
+  </div>
+</section>
+<!-- project detail  -->
+
+<!-- contact -->
+
+
+<section id="contact" class="py-16 px-6 md:px-20 bg-gray-50">
+  <!-- Section Title -->
+  <h2 class="text-3xl font-bold text-center mb-10">Get In Touch</h2>
+
+  <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-12">
+    
+    <!-- Contact Form -->
+    <div class="bg-white p-8 rounded-lg shadow">
+      <h3 class="text-2xl font-semibold mb-6">Contact Form</h3>
+      <form action="#" method="POST" class="space-y-4">
+        <input type="text" placeholder="Your Name" required class="w-full p-3 border rounded focus:outline-none focus:ring-2 focus:ring-indigo-500">
+        <input type="email" placeholder="Your Email" required class="w-full p-3 border rounded focus:outline-none focus:ring-2 focus:ring-indigo-500">
+        <input type="text" placeholder="Subject" required class="w-full p-3 border rounded focus:outline-none focus:ring-2 focus:ring-indigo-500">
+        <textarea placeholder="Your Message" rows="5" required class="w-full p-3 border rounded focus:outline-none focus:ring-2 focus:ring-indigo-500"></textarea>
+        <button type="submit" class="w-full py-3 bg-indigo-600 text-white font-semibold rounded hover:bg-indigo-700 transition">Send Message</button>
+      </form>
+    </div>
+
+    <!-- Direct Contact Info & Social Links -->
+    <div class="flex flex-col justify-center">
+      <h3 class="text-2xl font-semibold mb-6">Contact Information</h3>
+      <p class="text-gray-700 mb-4">
+        <strong>Email:</strong> yourname@example.com
+      </p>
+      <h4 class="text-xl font-semibold mb-4">Connect with me</h4>
+<!-- Social / Professional Links -->
+<div class="flex gap-6 text-2xl text-gray-600">
+  <!-- LinkedIn -->
+  <a href="https://linkedin.com/in/yourprofile" target="_blank" class="hover:text-indigo-600 transition">
+    <i class="fab fa-linkedin"></i>
+  </a>
+  
+  <!-- GitHub -->
+  <a href="https://github.com/yourprofile" target="_blank" class="hover:text-indigo-600 transition">
+    <i class="fab fa-github"></i>
+  </a>
+  
+  <!-- Dribbble -->
+  <a href="https://dribbble.com/yourprofile" target="_blank" class="hover:text-pink-500 transition">
+    <i class="fab fa-dribbble"></i>
+  </a>
+  
+  <!-- Behance -->
+  <a href="https://behance.net/yourprofile" target="_blank" class="hover:text-blue-500 transition">
+    <i class="fab fa-behance"></i>
+  </a>
+</div>
+
+    </div>
+
+  </div>
+</section>
+
+
+
+ <!-- contact -->
+
+
+</body>
+</html>
